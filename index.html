@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Task Manager</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="auth-box" id="authBox">
+
+            <h1>Task Manager</h1>
+
+            <input type="text" id="username" placeholder="Username">
+
+            <input type="password" id="password" placeholder="Password">
+
+            <button onclick="login()">Login</button>
+
+            <div class="forgot" onclick="forgotPassword()">
+                Forgot Password?
+            </div>
+
+            <hr>
+
+            <h2>Register</h2>
+
+            <input type="text" id="regName" placeholder="Full Name">
+
+            <input type="email" id="regEmail" placeholder="Email">
+
+            <input type="text" id="regUsername" placeholder="Username">
+
+            <input type="password" id="regPassword" placeholder="Password">
+
+            <button onclick="register()">Register</button>
+
+        </div>
+
+        <div class="dashboard" id="dashboard">
+
+            <h1>Task Dashboard</h1>
+
+            <div class="user-info" id="userInfo"></div>
+
+            <div class="task-form">
+
+                <input type="text" id="taskTitle" placeholder="Task Title">
+
+                <textarea id="taskDesc" placeholder="Task Description"></textarea>
+
+                <select id="priority">
+                    <option value="high">High Priority</option>
+                    <option value="medium">Medium Priority</option>
+                    <option value="low">Low Priority</option>
+                </select>
+
+                <input type="date" id="dueDate">
+
+                <input type="number" id="progress" placeholder="Progress %" min="0" max="100">
+
+                <button onclick="addTask()">Add Task</button>
+
+            </div>
+
+            <div class="task-list" id="taskList"></div>
+
+            <button class="logout" onclick="logout()">Logout</button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
